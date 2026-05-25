@@ -100,3 +100,9 @@ Main Menu → Game → Game Over → (Play Again / Main Menu)
 ## High Score
 
 Saved locally to `user://save.cfg` via Godot's `ConfigFile` API. No network required.
+
+---
+
+## Source Code
+
+This repository contains the project overview only. Full source code available on request.
